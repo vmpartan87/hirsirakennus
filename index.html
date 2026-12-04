@@ -1427,7 +1427,7 @@ const FT={
 let items=[],sel=null,drag=null;
 /* vakiokalustus: [tyyppi, x, z, kierto] — x vasemmasta ulkoseinästä, z takaseinästä, kierto 90° askelin */
 const PRESET=[
-  ['bed',0.49,1.09,0],['ns',1.09,0.27,0],['chair',2.45,0.33,2],['bed',2.5,1.58,0],['table',0.39,2.75,1],['chair',0.95,2.75,1],
+  ['bed',0.49,1.09,0],['ns',1.09,0.27,0],['ns',1.9,0.27,0],['bed',2.5,1.09,0],['table',0.39,2.75,1],['chair',0.95,2.75,1],
   ['rack',2.99,2.5,1],['bed',5.2,1.09,0],['bed',6.0,1.09,0],['ns',6.6,0.27,0],['table',6.5,3.55,1],['chair',5.95,3.55,3]];
 const selBox=new THREE.BoxHelper(undefined,0xd9822b);selBox.material.depthTest=false;selBox.renderOrder=20;selBox.visible=false;scene.add(selBox);
 const room=x=>x<MX?[T,MX-T/2]:[MX+T/2,W-T];
